@@ -1149,6 +1149,7 @@ window.computeBirthChart=function(y,m,d,h,city){var tz=city&&isFinite(Number(cit
     var views={home:'homeView',panchangam:'panchangamView',details:'detailsView',months:'monthsView',nakrasi:'nakrasiView',tara:'taraView',fest:'festView',horoscope:'horoscopeView',matching:'matchingView',settings:'settingsView',daily:'dailyView',hora:'horaView'};
     Object.keys(views).forEach(function(viewName){
       var view=document.getElementById(views[viewName]);
+      if(!view)return;
       view.hidden=viewName!==name;
       view.style.display=viewName===name?'':'none';
     });
