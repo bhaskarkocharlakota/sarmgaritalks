@@ -1,0 +1,19 @@
+{
+  "name": "SARMAGARITALKS Panchangam",
+  "short_name": "Panchangam",
+  "description": "Daily Telugu Panchangam, festivals, Nakshatra and Rasi details",
+  "start_url": "./Panchangam%20version1.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6efe6",
+  "theme_color": "#8a1c1c",
+  "icons": [
+    {
+      "src": "./Mobile%20application/panchangam-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
