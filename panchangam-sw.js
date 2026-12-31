@@ -1,4 +1,4 @@
-const CACHE_NAME='sarmagaritalks-panchangam-root-v1';
+const CACHE_NAME='sarmagaritalks-panchangam-root-v2';
 const APP_FILES=['./Panchangam%20version1.html','./panchangam-manifest.json','./Mobile%20application/panchangam-icon.svg'];
 
 self.addEventListener('install',function(event){
